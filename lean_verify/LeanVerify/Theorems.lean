@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hybrida_reentrancy_blocked
+#print axioms hybrida_underpaid_rejected
+#print axioms hybrida_zero_owner_rejected
+#print axioms hybrida_mint_preserves_cap
+#print axioms hybrida_mint_conserves_supply_diff
+end LeanVerify
